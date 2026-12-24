@@ -81,8 +81,6 @@ Compared SPGD, Prox-SVRG, Prox-SARAH and Prox-STORM for sparse S&P 500 portfolio
 
 <table>
 <tr>
-
-</td>
 <td width="50%" valign="top">
 
 <h3>📊 <a href="https://github.com/KM016/VR_SPY_SPO">Portfolio Optimisation & Monitoring Platform For Traders</a></h3>
@@ -94,9 +92,9 @@ Trader facing platform built around the sparse portfolio optimisation research, 
 <a href="https://github.com/chrisbsoo/spo-tools">API</a> ·
 <a href="https://github.com/chrisbsoo/spo-web">Dashboard</a>
 
-<code>Python</code> <code>FastAPI</code> <code>Portfolio Optimisation</code> 
+<code>Python</code> <code>FastAPI</code> <code>Portfolio Optimisation</code>
 
-  
+</td>
 <td width="50%" valign="top">
 
 <h3>🔥 <a href="https://github.com/KM016/storage_valuation">Natural Gas Forecasting & Storage Valuation</a></h3>
@@ -106,6 +104,7 @@ Forecasted Henry Hub prices using historical EIA vintages, storage levels and we
 <code>Python</code> <code>Time Series</code> <code>ARIMAX</code> <code>Linear Programming</code>
 
 </td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -117,9 +116,18 @@ CRR pricing engine for European and American options, with Greeks, Black–Schol
 
 <code>Python</code> <code>Derivatives</code> <code>Numerical Methods</code> <code>Streamlit</code>
 
-</tr>
 </td>
+<td width="50%" valign="top">
 
+<h3>📉 BTC Short-Horizon Alpha Research</h3>
+
+Raven Trading's December 2026 research challenge. Built a live BTC market data pipeline, tested order-book imbalance as a short-horizon predictive signal, and assessed whether the findings held up on unseen data.
+
+<img src="./raven-btc-2026-12-github.png" alt="Raven Trading BTC Research Challenge – Certificate of Participation, December 2026" width="310" />
+
+<code>Python</code> <code>Market Microstructure</code> <code>Time Series</code> <code>Model Validation</code>
+
+</td>
 </tr>
 </table>
 
