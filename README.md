@@ -119,7 +119,7 @@ CRR pricing engine for European and American options, with Greeks, Black–Schol
 </td>
 <td width="50%" valign="top">
 
-<h3>📉 BTC Short-Horizon Alpha Research</h3>
+<h3>📉 <a href="https://github.com/KM016/raven">BTC Short-Horizon Alpha Research</a></h3>
 
 Raven Trading's December 2026 research challenge. Built a live BTC market data pipeline, tested order-book imbalance as a short-horizon predictive signal, and assessed whether the findings held up on unseen data.
 
